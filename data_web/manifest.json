@@ -6,15 +6,15 @@
     "2023"
   ],
   "year_counts": {
-    "2026": 87469,
+    "2026": 87490,
     "2025": 102340,
     "2024": 119216,
     "2023": 121750
   },
-  "total_speeches": 430775,
-  "total_meetings": 744,
+  "total_speeches": 430796,
+  "total_meetings": 746,
   "latest_date": "2026-11-26",
   "earliest_date": "2023-02-24",
   "version": "4.1.0",
-  "last_updated": "2026-12-02 16:32:45"
+  "last_updated": "2026-12-03 20:50:02"
 }
